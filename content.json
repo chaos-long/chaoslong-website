@@ -337,10 +337,10 @@
         }
       ],
       "finish": {
-        "title": "Từ ý tưởng\nđến sản phẩm.",
-        "summary": "Thêm câu chuyện, hình ảnh và video demo khi sản phẩm sẵn sàng.",
-        "body": "## Vấn đề\n\n## Giải pháp\n\n## Kết quả và điều học được\n",
-        "status": "Đang phát triển",
+        "title": "TEM VÂN GIẤY",
+        "summary": "Tem vân giấy là loại một loại tem lưu dữ liệu, tương tự với QR Code hay Barcode. Khác ở\nđiểm, tem vân giấy, như tên, sử dụng các điểm khác biệt độc nhất trên vân của mỗi tờ giấy để\nlàm mã.",
+        "body": "",
+        "status": "Hoàn thiện sơ bộ",
         "demoUrl": "",
         "media": [],
         "cover": {
