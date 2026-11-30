@@ -343,7 +343,13 @@
         "status": "Đang phát triển",
         "demoUrl": "",
         "media": [],
-        "cover": null,
+        "cover": {
+          "id": "2b4970c2-836a-495c-a247-5f7f77c974c8",
+          "type": "embed",
+          "src": "https://youtu.be/Oi2-aEP9BDI?si=WryWveF1BcowR4wj",
+          "caption": "",
+          "name": "Video từ link"
+        },
         "coverCaption": "Không gian cho sản phẩm của bạn"
       }
     }
