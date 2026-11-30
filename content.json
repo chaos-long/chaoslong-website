@@ -342,7 +342,9 @@
         "body": "## Vấn đề\n\n## Giải pháp\n\n## Kết quả và điều học được\n",
         "status": "Đang phát triển",
         "demoUrl": "",
-        "media": []
+        "media": [],
+        "cover": null,
+        "coverCaption": "Không gian cho sản phẩm của bạn"
       }
     }
   ],
