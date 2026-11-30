@@ -216,7 +216,15 @@
         "eyebrow": "MỘT HÀNH TRÌNH MỚI",
         "title": "Xin chào,\nđây là Nhóm 1(Kỹ năng mềm).",
         "description": "ĐỒ ÁN CUỐI KỲ (HK1-2627)",
-        "note": "Mỗi ý tưởng đều có một hành trình."
+        "note": "Mỗi ý tưởng đều có một hành trình.",
+        "logo": {
+          "id": "9872bcd0-7355-4944-a406-c6c948c2f59d",
+          "type": "image",
+          "src": "media/3e68907b-8ce3-44e9-89da-13ae8b09ae47.png",
+          "caption": "",
+          "name": "logo.png",
+          "size": 3168
+        }
       },
       "team": [
         {
