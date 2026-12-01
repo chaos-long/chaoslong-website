@@ -401,7 +401,17 @@
         "body": "",
         "status": "Hoàn thiện sơ bộ",
         "demoUrl": "",
-        "media": [],
+        "media": [
+          {
+            "id": "4592a9c3-748d-4738-9ea3-de8a4fa6039e",
+            "type": "file",
+            "src": "media/b2d1d353-81c1-4936-b120-9b7470b19a92.pdf",
+            "caption": "",
+            "name": "Nhóm01_poster.pdf",
+            "size": 5323555,
+            "extension": "pdf"
+          }
+        ],
         "cover": {
           "id": "2b4970c2-836a-495c-a247-5f7f77c974c8",
           "type": "embed",
