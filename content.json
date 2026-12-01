@@ -403,13 +403,12 @@
         "demoUrl": "",
         "media": [
           {
-            "id": "4592a9c3-748d-4738-9ea3-de8a4fa6039e",
-            "type": "file",
-            "src": "media/b2d1d353-81c1-4936-b120-9b7470b19a92.pdf",
+            "id": "c50a1451-6926-44f6-8895-5a12b2920e9a",
+            "type": "image",
+            "src": "media/541c6069-c6c2-47e9-a70c-89f075e6eea3.jpg",
             "caption": "",
-            "name": "Nhóm01_poster.pdf",
-            "size": 5323555,
-            "extension": "pdf"
+            "name": "Nhóm01_poster_page-0001.jpg",
+            "size": 2312390
           }
         ],
         "cover": {
